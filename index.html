@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" id="meta-desc"
+    content="Alfatec Marine Engineering - Soluções completas em reparo naval, manutenção preventiva e preditiva. Atendimento 24h global.">
+  <meta name="keywords" content="Engenharia Naval, Reparo Naval, Manutenção Marítima, Alfatec Marine, Santos, Offshore">
+  <meta name="author" content="Alfatec Marine IT Dept">
+
+  <meta property="og:title" content="Alfatec Marine | Engenharia Naval Global">
+  <meta property="og:description"
+    content="Soluções completas em reparo naval, manutenção preventiva e preditiva. Atendimento 24h.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#1a5c96">
+
+  <link rel="shortcut icon" href="./logo/LOGO-ALFATEC-EM-PDF_2.ico" type="image/x-icon">
+
+  <title id="page-title">Alfatec Marine | Engenharia Naval</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+  <link rel="stylesheet" href="global.css">
+  <link rel="stylesheet" href="sections.css">
+  <link rel="stylesheet" href="mobile.css">
+</head>
+
+<body>
+
+  <div id="fade-overlay"></div>
+
+  <header id="header">
+    <div class="container header-container">
+      <div class="header-left">
+        <a href="#home" class="logo" aria-label="Ir para o início">
+          <img src="logo/LOGO ALFATEC EM PDF 1.webp" alt="Logo Alfatec Marine">
+        </a>
+
+        <nav class="nav-menu" id="nav-menu">
+          <ul>
+            <li><a href="#home" class="nav-link" data-translate="nav_home">Início</a></li>
+            <li><a href="#diferenciais" class="nav-link" data-translate="nav_diff">Diferenciais</a></li>
+            <li><a href="#sobre" class="nav-link" data-translate="nav_about">Sobre Nós</a></li>
+            <li><a href="#servicos" class="nav-link" data-translate="nav_services">Serviços</a></li>
+            <li><a href="#galeria" class="nav-link" data-translate="nav_projects">Galeria</a></li>
+            <li><a href="#" class="btn-contact open-modal" data-translate="btn_contact">Fale Conosco</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="header-right">
+        <div class="social-icons">
+          <a href="https://www.instagram.com/alfatecmarinebrazil/" target="_blank" aria-label="Instagram"><i
+              class="ph ph-instagram-logo"></i></a>
+          <a href="https://br.linkedin.com/company/alfatec-marine-brasil-ltda" target="_blank" aria-label="LinkedIn"><i
+              class="ph ph-linkedin-logo"></i></a>
+        </div>
+
+        <button id="theme-toggle" class="theme-btn" aria-label="Alternar Tema">
+          <i class="ph ph-moon"></i>
+        </button>
+
+        <div class="language-selector">
+          <div class="current-lang">
+            <img id="current-flag"
+              src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/64px-Flag_of_Brazil.svg.png"
+              alt="Português">
+            <i class="ph ph-caret-down"></i>
+          </div>
+          <div class="lang-dropdown">
+            <a href="#" id="lang-en" aria-label="Switch to English">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a4/Flag_of_the_United_States.svg/64px-Flag_of_the_United_States.svg.png"
+                alt="English"> English
+            </a>
+            <a href="#" id="lang-pt" aria-label="Mudar para Português">
+              <img
+                src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/05/Flag_of_Brazil.svg/64px-Flag_of_Brazil.svg.png"
+                alt="Português"> Português
+            </a>
+          </div>
+        </div>
+
+        <div class="hamburger" id="hamburger" aria-label="Menu Mobile">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section id="home" class="hero quality-hero">
+
+    <video autoplay muted loop playsinline class="hero-video-bg">
+      <source src="img/hero-video.mp4" type="video/mp4">
+    </video>
+
+    <div class="hero-overlay"></div>
+
+    <div class="container hero-content-quality hidden">
+      <h1 class="hero-title-main">
+        <span data-translate="hero_prefix">Excelência Global em</span><br>
+        <span class="typewriter-text" id="typewriter-text"></span><span class="cursor">|</span>
+      </h1>
+
+      <p class="hero-description" data-translate="hero_desc">
+        Engenharia Naval, Manutenção Preditiva e Reparos Offshore.<br>
+        Qualidade certificada e prontidão <strong>24/7/365</strong>.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#servicos" class="btn-primary"
+          onclick="document.querySelector('#servicos').scrollIntoView({behavior: 'smooth'})"
+          data-translate="btn_explore">
+          Explorar Soluções
+        </a>
+        <a href="iso/CERTIFICADO-ISOEMPORTUGUES.pdf" target="_blank" class="btn-iso large">
+          <i class="ph ph-certificate"></i> ISO 9001
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="diferenciais" class="differentiators-section">
+    <div class="container">
+      <div class="diff-grid">
+        <div class="diff-card hidden">
+          <i class="ph ph-shield-check"></i>
+          <h3 data-translate="diff_safety_title">Segurança Total</h3>
+          <p data-translate="diff_safety_desc">Procedimentos rigorosos e certificações de classe.</p>
+        </div>
+        <div class="diff-card hidden">
+          <i class="ph ph-users-three"></i>
+          <h3 data-translate="diff_team_title">Equipe Expert</h3>
+          <p data-translate="diff_team_desc">Técnicos treinados nas mais recentes tecnologias navais.</p>
+        </div>
+        <div class="diff-card hidden">
+          <i class="ph ph-currency-circle-dollar"></i>
+          <h3 data-translate="diff_cost_title">Custo-Eficiente</h3>
+          <p data-translate="diff_cost_desc">Soluções de alta qualidade com preços justos e transparentes.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre" class="about-style-neon">
+    <div class="container about-wrapper-neon">
+      <div class="about-content-neon hidden">
+        <span class="section-subtitle text-highlight" data-translate="about_subtitle">SAIBA MAIS UM POUCO</span>
+        <h2 class="section-title-left" data-translate="about_title_2">Sobre Nós</h2>
+        <div class="about-text-block">
+          <p data-translate="about_p1">Nós da Alfatec Marine Engineering, somos dedicados à reparação e
+            manutenção marítima...</p>
+          <p data-translate="about_p2">Nossa trajetória é baseada na capacidade técnica e segurança...</p>
+          <p data-translate="about_p3">Entendemos a urgência do setor naval. Nossa equipe experiente está
+            disponível <strong>24/7/365</strong>...</p>
+        </div>
+        <a href="iso/FOLDER ALFATEC EXTERNO E INTERNO (1).pdf" target="_blank" class="btn-outline btn-download"
+          data-translate="about_download_folder">
+          Baixe nosso Folder <i class="ph ph-download-simple"></i>
+        </a>
+      </div>
+      <div class="about-image-neon hidden">
+        <div class="circular-image-wrapper">
+          <img src="img/IMG-20251014-WA0002.webp" alt="Soldador Alfatec em operação" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicos" class="services-layout">
+    <div class="container services-container">
+      <div class="services-text hidden">
+        <span class="section-subtitle" data-translate="services_subtitle">ESCOPO DE TRABALHO</span>
+        <h2 data-translate="services_title">Tudo dentro das normas de segurança</h2>
+        <p class="highlight-p" data-translate="services_p1">Nossas atividades estão focadas em soluções
+          completas de engenharia marítima.</p>
+        <p data-translate="services_p2">Oferecemos soluções abrangentes e seguras para qualquer tipo de navio.
+        </p>
+        <div class="services-nav-controls">
+          <button id="serv-left" class="nav-btn" aria-label="Serviço Anterior"><i class="ph ph-caret-left"></i></button>
+          <button id="serv-right" class="nav-btn" aria-label="Próximo Serviço"><i
+              class="ph ph-caret-right"></i></button>
+          <span class="nav-hint" data-translate="serv_nav_hint">Navegue pelos serviços</span>
+        </div>
+        <a href="#" class="btn-link open-modal" style="margin-top: 20px;">
+          <span data-translate="btn_engineer">Fale com um Engenheiro</span> <i class="ph ph-arrow-right"></i>
+        </a>
+      </div>
+
+      <div class="services-slider-area hidden">
+        <div class="services-track">
+          <div class="service-mini-card open-service-modal" data-key="serv_01"><i class="ph ph-wrench"></i>
+            <h4 data-translate="serv_01">Serviços Mecânicos</h4>
+          </div>
+          <div class="service-mini-card open-service-modal" data-key="serv_02"><i class="ph ph-engine"></i>
+            <h4 data-translate="serv_02">Revisão de Motores</h4>
+          </div>
+          <div class="service-mini-card open-service-modal" data-key="serv_03"><i class="ph ph-fire"></i>
+            <h4 data-translate="serv_03">Soldagem & Caldeiraria</h4>
+          </div>
+          <div class="service-mini-card open-service-modal" data-key="serv_04"><i class="ph ph-chart-bar"></i>
+            <h4 data-translate="serv_04">Guindastes e Lanças</h4>
+          </div>
+          <div class="service-mini-card open-service-modal" data-key="serv_05"><i class="ph ph-barbell"></i>
+            <h4 data-translate="serv_05">Teste de Carga</h4>
+          </div>
+          <div class="service-mini-card open-service-modal" data-key="serv_06"><i class="ph ph-lightning"></i>
+            <h4 data-translate="serv_06">Elétrica e Automação</h4>
+          </div>
+          <div class="service-mini-card open-service-modal" data-key="serv_07"><i class="ph ph-arrows-clockwise"></i>
+            <h4 data-translate="serv_07">Rebobinamento</h4>
+          </div>
+          <div class="service-mini-card open-service-modal" data-key="serv_08"><i class="ph ph-package"></i>
+            <h4 data-translate="serv_08">Fornecimento de Peças</h4>
+          </div>
+          <div class="service-mini-card open-service-modal" data-key="serv_09"><i class="ph ph-compass"></i>
+            <h4 data-translate="serv_09">Navegação e Ponte</h4>
+          </div>
+          <div class="service-mini-card open-service-modal" data-key="serv_10"><i class="ph ph-radio"></i>
+            <h4 data-translate="serv_10">Rádio e VDR</h4>
+          </div>
+          <div class="service-mini-card open-service-modal" data-key="serv_11"><i class="ph ph-lifebuoy"></i>
+            <h4 data-translate="serv_11">Equip. de Segurança</h4>
+          </div>
+          <div class="service-mini-card open-service-modal" data-key="serv_12"><i class="ph ph-elevator"></i>
+            <h4 data-translate="serv_12">Elevadores Marítimos</h4>
+          </div>
+          <div class="service-mini-card open-service-modal" data-key="serv_13"><i class="ph ph-clipboard-text"></i>
+            <h4 data-translate="serv_13">Inspeções Técnicas</h4>
+          </div>
+          <div class="service-mini-card open-service-modal" data-key="serv_14"><i class="ph ph-certificate"></i>
+            <h4 data-translate="serv_14">Inspeção de Solda N2</h4>
+          </div>
+          <div class="service-mini-card open-service-modal" data-key="serv_15"><i class="ph ph-waveform"></i>
+            <h4 data-translate="serv_15">Manutenção Preditiva</h4>
+          </div>
+          <div class="service-mini-card open-service-modal" data-key="serv_16"><i class="ph ph-flask"></i>
+            <h4 data-translate="serv_16">Análise de Óleo</h4>
+          </div>
+          <div class="service-mini-card open-service-modal" data-key="serv_17"><i class="ph ph-scan"></i>
+            <h4 data-translate="serv_17">Ultrassom e Espessura</h4>
+          </div>
+          <div class="service-mini-card open-service-modal" data-key="serv_18"><i class="ph ph-anchor"></i>
+            <h4 data-translate="serv_18">IWS Classificado</h4>
+          </div>
+          <div class="service-mini-card open-service-modal" data-key="serv_19"><i class="ph ph-drop"></i>
+            <h4 data-translate="serv_19">Limpeza de Casco</h4>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="galeria" class="gallery-section">
+    <div class="container">
+      <div class="gallery-header">
+        <h2 class="section-title hidden" data-translate="gallery_title">Atuação em Campo</h2>
+        <div class="gallery-nav">
+          <button id="scroll-left" class="nav-btn" aria-label="Imagem Anterior"><i
+              class="ph ph-caret-left"></i></button>
+          <button id="scroll-right" class="nav-btn" aria-label="Próxima Imagem"><i
+              class="ph ph-caret-right"></i></button>
+        </div>
+      </div>
+      <div class="gallery-wrapper hidden">
+        <div class="gallery-track">
+          <div class="gallery-item open-gallery-modal" data-category="main_engine">
+            <img src="img/galeria/main engine overhaul.webp" alt="Main Engine Overhaul" loading="lazy">
+            <div class="overlay"><span data-translate="gal_item_main">Main Engine Overhaul</span></div>
+          </div>
+          <div class="gallery-item open-gallery-modal" data-category="aux_engine">
+            <img src="img/galeria/Aux engine overhaul.webp" alt="Aux Engine Overhaul" loading="lazy">
+            <div class="overlay"><span data-translate="gal_item_aux">Aux Engine Overhaul</span></div>
+          </div>
+          <div class="gallery-item open-gallery-modal" data-category="turbo_gov">
+            <img src="img/galeria/turbo charger overhaul.webp" alt="Turbo & Governor" loading="lazy">
+            <div class="overlay"><span data-translate="gal_item_turbo">Turbo & Governor</span></div>
+          </div>
+          <div class="gallery-item open-gallery-modal" data-category="eletrica">
+            <img src="img/galeria/Alternator bearing renewal 2.webp" alt="Electrical Repair" loading="lazy">
+            <div class="overlay"><span data-translate="gal_item_2">Electric & Automation</span></div>
+          </div>
+          <div class="gallery-item open-gallery-modal" data-category="termografia">
+            <img src="img/galeria/thermographic survey high voltage.webp" alt="Thermographic Survey" loading="lazy">
+            <div class="overlay"><span data-translate="gal_item_termo">Thermographic Survey</span></div>
+          </div>
+          <div class="gallery-item open-gallery-modal" data-category="rotor">
+            <img src="img/galeria/rotor sail services.webp" alt="Rotor Sail Services" loading="lazy">
+            <div class="overlay"><span data-translate="gal_item_rotor">Rotor Sail Services</span></div>
+          </div>
+          <div class="gallery-item open-gallery-modal" data-category="guindaste">
+            <img src="img/galeria/deck crane load test.webp" alt="Deck Crane Repair" loading="lazy">
+            <div class="overlay"><span data-translate="gal_item_guindaste">Deck Crane Repair</span></div>
+          </div>
+          <div class="gallery-item open-gallery-modal" data-category="mooring">
+            <img src="img/galeria/windlass repair.webp" alt="Mooring Winch" loading="lazy">
+            <div class="overlay"><span data-translate="gal_item_mooring">Mooring Winch</span></div>
+          </div>
+          <div class="gallery-item open-gallery-modal" data-category="caldeira">
+            <img src="img/galeria/welding and grinding boiler repair.webp" alt="Boiler Repair" loading="lazy">
+            <div class="overlay"><span data-translate="gal_item_caldeira">Boiler & Tank Repair</span></div>
+          </div>
+          <div class="gallery-item open-gallery-modal" data-category="hatch">
+            <img src="img/galeria/hatch coaming insert repair.webp" alt="Hatch Cover Repair" loading="lazy">
+            <div class="overlay"><span data-translate="gal_item_hatch">Hatch Cover Repair</span></div>
+          </div>
+          <div class="gallery-item open-gallery-modal" data-category="pintura">
+            <img src="img/galeria/load line stencil paiting.webp" alt="Load Line Stencil" loading="lazy">
+            <div class="overlay"><span data-translate="gal_item_pintura">Load Line Stencil</span></div>
+          </div>
+          <div class="gallery-item open-gallery-modal" data-category="cruzeiros">
+            <img src="img/galeria/Cruise ship repair on pool roof protections 2.webp" alt="Cruise Ship Repair"
+              loading="lazy">
+            <div class="overlay"><span data-translate="gal_item_cruzeiro">Cruise Ship Repair</span></div>
+          </div>
+          <div class="gallery-item open-gallery-modal" data-category="compressor">
+            <img src="img/galeria/compressor installation.webp" alt="Compressor Installation" loading="lazy">
+            <div class="overlay"><span data-translate="gal_item_4">Compressor Install.</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="video-institucional" class="video-section">
+    <div class="container video-wrapper">
+
+      <div class="video-left-column">
+        <div class="video-box hidden">
+          <video id="promoVideo" controls muted playsinline width="100%">
+            <source src="img/Video Alfatec - 2025.webm" type="video/webm">
+            <source src="img/Video Alfatec - 2025.mp4" type="video/mp4">
+            Seu navegador não suporta o elemento de vídeo.
+          </video>
+        </div>
+
+        <div class="video-stats-dashboard hidden">
+          <div class="stats-grid">
+            <div class="stat-item">
+              <div class="stat-icon-box">
+                <i class="ph ph-boat"></i>
+              </div>
+              <div class="stat-info">
+                <span class="stat-num">562</span>
+                <span class="stat-label" data-translate="stats_ships">Navios Atendidos</span>
+              </div>
+            </div>
+
+            <div class="stat-item">
+              <div class="stat-icon-box">
+                <i class="ph ph-briefcase"></i>
+              </div>
+              <div class="stat-info">
+                <span class="stat-num">1.5k+</span>
+                <span class="stat-label" data-translate="stats_jobs">Trabalhos Concluídos</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="score-card">
+            <div class="circular-chart">
+              <div class="inner-circle">5.0</div>
+            </div>
+            <div class="score-details">
+              <div class="stars">
+                <i class="ph-fill ph-star"></i>
+                <i class="ph-fill ph-star"></i>
+                <i class="ph-fill ph-star"></i>
+                <i class="ph-fill ph-star"></i>
+                <i class="ph-fill ph-star"></i>
+              </div>
+              <span class="score-label" data-translate="stats_score">Satisfação Cliente</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="video-text hidden">
+        <h2 class="section-title-left" data-translate="video_title">Compromisso Alfatec</h2>
+        <p data-translate="video_p1">Acreditamos que a qualidade e a prontidão são essenciais no ambiente naval.</p>
+        <p data-translate="video_p2">Nossa equipe técnica altamente qualificada garante eficiência e segurança.</p>
+
+        <div class="quality-policy-box">
+          <h4 data-translate="policy_title"><i class="ph ph-medal"></i> Política de Qualidade</h4>
+          <p class="policy-text" data-translate="policy_text">A Alfatec Marine Engineering tem o compromisso de oferecer
+            serviços especializados com qualidade...</p>
+          <span class="policy-signature">Rafael Carnelós - <span data-translate="policy_role">Diretor</span></span>
+        </div>
+
+        <div class="cert-layout-wrapper">
+          <ul class="hero-list">
+            <li><i class="ph ph-check-circle"></i> <span data-translate="video_check1">Atendimento 24h Global</span>
+            </li>
+            <li><i class="ph ph-check-circle"></i> <span data-translate="video_check2">Certificações
+                Internacionais</span></li>
+          </ul>
+
+          <div class="cert-logos-group">
+            <img src="logo/logo-dnv.webp" alt="DNV ISO 9001" class="cert-logo dnv-style">
+            <div class="shipserv-badge-custom">
+              <img src="logo/ShipServ-logo-Search.webp" alt="ShipServ S Logo" class="ss-icon">
+              <div class="ss-text-block">
+                <span class="ss-title">Trade Net</span>
+                <span class="ss-number">304737</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="video-partners">
+          <span class="vp-label" data-translate="partners_title">Parceiros Oficiais:</span>
+          <div class="vp-logos">
+            <a href="https://www.bawat.com/after-sales/" target="_blank"><img src="logo/bawat.WebP" alt="Bawat"
+                class="p-bawat" loading="lazy"></a>
+            <a href="https://www.lopolight.com/" target="_blank"><img src="logo/lopolight.webp" alt="Lopolight"
+                class="p-lopolight" loading="lazy"></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contato-info" class="contact-section">
+    <div class="container">
+      <div class="contact-box hidden">
+        <h2 class="section-title" data-translate="contact_title">Canais de Atendimento</h2>
+        <div class="contact-details">
+          <div class="c-item"><i class="ph ph-map-pin"></i>
+            <h3 data-translate="contact_hq">Sede</h3>
+            <p data-translate="contact_address">Rua Vereador Henrique Soler, 287<br>Santos - SP</p>
+          </div>
+          <div class="c-item"><i class="ph ph-phone-call"></i>
+            <h3 data-translate="contact_24h">Plantão 24h</h3>
+            <p>+55 13 3261-8295<br>+55 13 99745-7007</p>
+          </div>
+          <div class="c-item"><i class="ph ph-envelope-simple"></i>
+            <h3 data-translate="contact_email">Email</h3>
+            <p><a href="mailto:brazil@alfatecmarine.com.br"
+                style="color: var(--primary);">brazil@alfatecmarine.com.br</a></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer id="footer" class="alfatec-footer-sophisticated">
+    <div class="container footer-grid">
+      <div class="footer-col logo-col">
+        <img src="logo/LOGO ALFATEC EM PDF 1.webp" alt="Alfatec Marine" class="footer-logo">
+      </div>
+      <div class="footer-col about-col">
+        <h4 data-translate="footer_about_title">Sobre Nós</h4>
+        <p class="footer-text" data-translate="footer_about_text">Grande variedade de soluções de reparo de
+          navios.</p>
+        <div class="social-wrapper">
+          <span class="follow-label" data-translate="footer_follow">Siga-nos:</span>
+          <div class="footer-socials">
+            <a href="https://www.instagram.com/alfatecmarinebrazil/" target="_blank" class="social-icon"><i
+                class="ph ph-instagram-logo"></i></a>
+            <a href="https://br.linkedin.com/company/alfatec-marine-brasil-ltda" target="_blank" class="social-icon"><i
+                class="ph ph-linkedin-logo"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-col nav-col">
+        <h4 data-translate="footer_nav_title">Navegue</h4>
+        <ul class="footer-links">
+          <li><a href="#home" data-translate="nav_home">Início</a></li>
+          <li><a href="#diferenciais" data-translate="nav_diff">Diferenciais</a></li>
+          <li><a href="#sobre" data-translate="nav_about">Sobre Nós</a></li>
+          <li><a href="#servicos" data-translate="nav_services">Serviços</a></li>
+          <li><a href="#galeria" data-translate="nav_projects">Galeria</a></li>
+          <li><a href="#" class="open-modal highlight-link" data-translate="btn_contact">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-col legal-col">
+        <h4>Alfatec Marine</h4>
+        <div class="copyright-block">
+          <p>Copyright © 2025</p>
+          <p data-translate="footer_rights">Todos os direitos reservados</p>
+        </div>
+        <div class="webdesign-credit">
+          <span class="credit-label">Design by</span>
+          <span class="it-dept">IT Department</span>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bar"></div>
+  </footer>
+
+  <div id="galleryGridModal" class="modal-overlay">
+    <div class="modal-content modal-large">
+      <span class="close-grid-modal">&times;</span>
+      <h2 id="grid-modal-title" style="color: var(--primary); margin-bottom: 20px;"
+        data-translate="gallery_modal_title">Galeria</h2>
+      <div class="modal-gallery-grid" id="modal-gallery-grid">
+      </div>
+    </div>
+  </div>
+
+  <div id="lightboxModal" class="lightbox-overlay">
+    <span class="close-lightbox">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+    <div id="caption"></div>
+  </div>
+
+  <div id="contactModal" class="modal-overlay">
+    <div class="modal-content">
+      <span class="close-modal">&times;</span>
+      <h2 data-translate="modal_title">Fale Conosco</h2>
+      <p data-translate="modal_desc">Preencha o formulário para iniciar o atendimento via e-mail.</p>
+
+      <form class="contact-form" id="alfatecForm">
+        <div class="input-group">
+          <label data-translate="form_name">Nome</label>
+          <input type="text" name="name" required placeholder="Seu nome completo">
+        </div>
+        <div class="input-group">
+          <label data-translate="form_company">Empresa</label>
+          <input type="text" name="company" placeholder="Nome da sua empresa">
+        </div>
+        <div class="input-group">
+          <label data-translate="form_phone">Telefone / WhatsApp</label>
+          <input type="tel" name="phone" required placeholder="+55 (XX) XXXXX-XXXX">
+        </div>
+        <div class="input-group">
+          <label>Email</label>
+          <input type="email" name="email" required placeholder="seu@email.com">
+        </div>
+        <div class="input-group">
+          <label data-translate="form_subject">Assunto</label>
+          <select name="_subject">
+            <option value="Cotacao">Cotação</option>
+            <option value="Servico">Serviço</option>
+            <option value="Outros">Outros</option>
+          </select>
+        </div>
+        <div class="input-group">
+          <label data-translate="form_msg">Mensagem</label>
+          <textarea name="message" rows="4" required placeholder="Descreva sua solicitação..."></textarea>
+        </div>
+
+        <input type="text" name="_honey" style="display:none">
+        <input type="hidden" name="_captcha" value="false">
+
+        <button type="submit" class="btn-primary full-width" data-translate="btn_send">Enviar Mensagem</button>
+        <p id="form-status" style="margin-top:15px; color:#ccc; display:none;"></p>
+      </form>
+    </div>
+  </div>
+
+  <div id="serviceModal" class="modal-overlay">
+    <div class="modal-content">
+      <span class="close-service-modal">&times;</span>
+      <h2 id="modal-service-title" style="color: var(--primary); margin-bottom: 20px;">Título</h2>
+      <p id="modal-service-desc" style="font-size: 1.1rem; line-height: 1.6;">Descrição...</p>
+      <button id="btn-quote-service" class="btn-primary" style="margin-top: 20px; width: 100%;"
+        data-translate="btn_quote">Solicitar
+        Cotação</button>
+    </div>
+  </div>
+
+  <a href="https://api.whatsapp.com/send/?phone=551332618295&text&type=phone_number&app_absent=0" target="_blank"
+    class="whatsapp-float" title="Fale conosco no WhatsApp">
+    <i class="ph ph-whatsapp-logo"></i>
+  </a>
+
+  <script src="script.js"></script>
+
+</body>
+
+</html>
